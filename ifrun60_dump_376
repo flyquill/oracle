@@ -1,0 +1,35 @@
+[05/15/25 14:59:02 West Asia Standard Time]::Client Status [ConnId=0, PID=376]
+	>> ERROR: Abnormal termination, Error Code: C0000005 ACCESS_VIOLATION
+
+======================= STACK DUMP =======================
+
+Fault address:  64103001 01:00102001
+Module: C:\orant\BIN\ORA805.dll
+
+System Information:
+Operating System: Windows NT Version 6.2 Build 9200 
+Command line: "C:\orant\BIN\ifrun60.EXE" "Z:\ORCL\admin_login.fmx"
+FORM/BLOCK/FIELD: RPT_LEDGER:ACCOUNTS.ACCOUNT_NAME
+Last Trigger: KEY-NEXT-ITEM - (Execution Suspended)
+Msg: <NULL>
+Last Builtin: EXECUTE_QUERY - (Successfully Completed)
+
+Registers:
+EAX:03FA0264
+EBX:03FA0A5C
+ECX:03F9B901
+EDX:00000000
+ESI:00000D10
+EDI:03FA0428
+CS:EIP:0023:64103001
+SS:ESP:002B:0019BB94  EBP:0019F368
+DS:002B  ES:002B  FS:0053  GS:002B
+Flags:00010246
+
+
+Call stack:
+Address   Frame
+64103001  0019F368  vsnupr
+640016A9  0019F390  OCIDescribeAny
+5D105D19  0019F8E8  ickdescObject
+

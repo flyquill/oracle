@@ -1,0 +1,40 @@
+[03/01/25 16:15:44 West Asia Standard Time]::Client Status [ConnId=0, PID=10216]
+	>> ERROR: Abnormal termination, Error Code: C0000006 IN_PAGE_ERROR
+
+======================= STACK DUMP =======================
+
+Fault address:  75B09C24 01:00088C24
+Module: C:\WINDOWS\System32\MSVCRT.dll
+
+System Information:
+Operating System: Windows NT Version 6.2 Build 9200 
+Command line: "C:\orant\BIN\ifrun60.EXE" "Z:\ORCL\admin_login.fmx"
+FORM/BLOCK/FIELD: DASHBOARD:BLOCK7.LEDGERBTN
+Last Trigger: WHEN-BUTTON-PRESSED - (Updating Error information)
+Msg: <NULL>
+Last Builtin: RUN_PRODUCT - (Successfully Completed)
+
+Registers:
+EAX:07FE0030
+EBX:0000004F
+ECX:00000013
+EDX:7EFEFEFF
+ESI:07FE0030
+EDI:5D173AF0
+CS:EIP:0023:75B09C24
+SS:ESP:002B:0019EF50  EBP:03292804
+DS:002B  ES:002B  FS:0053  GS:002B
+Flags:00010203
+
+
+Call stack:
+Address   Frame
+75B09C24  0019EF58  0001:00088C24 C:\WINDOWS\System32\MSVCRT.dll
+5D1535AF  0019EF68  sieh_ipfenter
+5DF41078  0019EFFC  exiterr
+75BC67C1  0019F0A8  0001:000357C1 C:\WINDOWS\System32\USER32.dll
+5D1177A5  0019F10C  icsmem
+60227F56  0019F118  sltsmnr
+602351C5  0019F138  ssltssigmask
+5D15C2BA  0019F154  simfr
+

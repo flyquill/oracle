@@ -1,0 +1,36 @@
+[05/06/25 15:10:34 Pakistan Standard Time]::Client Status [ConnId=0, PID=8756]
+	>> ERROR: Abnormal termination, Error Code: C0000005 ACCESS_VIOLATION
+
+======================= STACK DUMP =======================
+
+Fault address:  02AC714C 64CCE186:00000001
+Module: $
+
+System Information:
+Operating System: Windows NT Version 6.2 Build 9200 
+Command line: "C:\orant\BIN\ifrun60.EXE" "Z:\ORCL\admin_login.fmx"
+FORM/BLOCK/FIELD: SALE_INV:SALM.EXITBTN
+Last Trigger: WHEN-BUTTON-PRESSED - (Execution Suspended)
+Msg: <NULL>
+Last Builtin: EXIT_FORM - (Successfully Completed)
+
+Registers:
+EAX:04C6D2AE
+EBX:07B7D120
+ECX:02AC714C
+EDX:07B7D120
+ESI:00DD86A8
+EDI:00000000
+CS:EIP:0023:02AC714C
+SS:ESP:002B:0019F048  EBP:0019F160
+DS:002B  ES:002B  FS:0053  GS:002B
+Flags:00010202
+
+
+Call stack:
+Address   Frame
+02AC714C  0019F044  0000:00000000 
+64C99AAD  0019F160  uiezCallVWInstance
+5DF32FA9  0019F194  exiterr
+5DF1B45E  0019F1B4  exiterr
+

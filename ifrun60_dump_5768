@@ -1,0 +1,37 @@
+[06/24/25 11:03:00 Pakistan Standard Time]::Client Status [ConnId=0, PID=5768]
+	>> ERROR: Abnormal termination, Error Code: C0000094 INT_DIVIDE_BY_ZERO
+
+======================= STACK DUMP =======================
+
+Fault address:  6453AC27 01:00039C27
+Module: C:\orant\BIN\PLS805.dll
+
+System Information:
+Operating System: Windows NT Version 6.2 Build 9200 
+Command line: "C:\orant\BIN\ifrun60.EXE" "Z:\ORCL\admin_login.fmx"
+FORM/BLOCK/FIELD: ENTRY_TRACKER:ACTIONS.EXITBTN
+Last Trigger: WHEN-BUTTON-PRESSED - (In Progress)
+Msg: <NULL>
+Last Builtin: EXECUTE_QUERY - (Successfully Completed)
+
+Registers:
+EAX:00000014
+EBX:0019E698
+ECX:00000000
+EDX:00000000
+ESI:048EE25C
+EDI:6453AB90
+CS:EIP:0023:6453AC27
+SS:ESP:002B:0019E5D8  EBP:0019E5F4
+DS:002B  ES:002B  FS:0053  GS:002B
+Flags:00010246
+
+
+Call stack:
+Address   Frame
+6453AC27  0019E5F4  pkiinflate
+64544E1D  0019E654  pkrbf
+6453AB78  0019E6A0  pkiinflate
+6453A9D1  0019E720  pkiinflate
+67AEE5DB  0019E7E0  depluxdcode
+
